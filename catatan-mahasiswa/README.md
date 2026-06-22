@@ -7,8 +7,6 @@
 
 ---
 
-## 🎯 TUJUAN PROJECT
-
 Mini Project Catatan Mahasiswa adalah aplikasi berbasis web yang dibangun untuk mengelola data catatan harian mahasiswa secara digital. Project ini dibuat menggunakan Framework Laravel sebagai pemenuhan Tugas Praktikum Pemrograman Web.
 
 ---
@@ -59,15 +57,15 @@ Mini Project Catatan Mahasiswa adalah aplikasi berbasis web yang dibangun untuk 
 
 ## 📎 LAMPIRAN
 
-- **Source code lengkap:**
+- **Source code lengkap**
 
-- **Link Video demo penjelasan kode program & alur kerja:** [YouTube](https://www.youtube.com/watch?v=......)
+- **Link Video demo penjelasan kode program & alur kerja:** [YouTube](https://youtu.be/FAy3ls6Ja34?si=Zh3zlvsn-T33jSkC)
 
 ---
 
 ## 🙏 TERIMA KASIH
 
 Dibuat untuk memenuhi tugas praktikum Pemrograman Web.
-```
+
 
 ---
